@@ -1,0 +1,30 @@
+{
+  "configurations": [
+    {
+      "name": "ESP-IDF",
+      "compilerPath": "${env:IDF_TOOLS_PATH}/tools/xtensa-esp-elf-gdb/16.2_20250324/xtensa-esp-elf-gdb",
+      "cStandard": "c11",
+      "cppStandard": "c++11",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "${env:IDF_PATH}/components/freertos/FreeRTOS-Kernel/include",
+        "${env:IDF_PATH}/components/**",
+        "${env:IDF_PATH}/components/soc/esp32/include",
+        "${env:IDF_PATH}/components/soc/esp32/include/soc",
+        "${env:IDF_PATH}/components/esp_rom/include",
+        "${env:IDF_PATH}/components/esp_common/include",
+        "${env:IDF_PATH}/components/esp_hw_support/include",
+        "${env:IDF_PATH}/components/newlib/platform_include"
+      ],
+      "defines": [
+        "_POSIX_SOURCE",
+        "ESP_PLATFORM"
+      ],
+      "intelliSenseMode": "linux-gcc-x64",
+      "compilerArgs": [
+        "-mlongcalls"
+      ]
+    }
+  ],
+  "version": 4
+}
